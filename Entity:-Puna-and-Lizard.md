@@ -1,7 +1,9 @@
 ![PunaPic](https://github.com/TombEngine/Resources/blob/main/Wad2%20Objects/Pics/punaPic.jpg)
 
 ## Description:
-Included in TR3, Puna is the boss who posses the Ora dagger, he uses the artefact to obtain the power of lightning and the mutation to create Lizard men. When trigger, he remains immobile until Lara get closes, then he rotates toward her and shot her with lightnings from his throne, eventually, he also invoke Lizard to harass Lara, while Lizards are in the place, Puna summons a magic shield to stops Lara's bullets. Once he gets defeated, a big magical explossion happens in the place making Puna dissapear.
+Included in TR3, Puna is the boss who posses the Ora dagger, he uses the artefact to obtain the power of lightning and the mutation to create Lizard men. 
+
+When the Puna triggered in the level, he remains immobile until Lara get closes, then he rotates toward her and shot her with lightnings from his throne, eventually, he also invoke Lizard to harass Lara, while Lizards are in the place, Puna summons a magic shield to stops Lara's bullets. Once he gets defeated, a big magical explossion happens in the place making Puna dissapear.
 
 ## Links:
 * TEN Repo: https://github.com/TombEngine/Resources/blob/main/Wad2%20Objects/tr3_puna_TEN.wad2
