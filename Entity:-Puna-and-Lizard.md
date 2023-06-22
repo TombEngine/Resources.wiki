@@ -3,7 +3,7 @@
 ## Description:
 Included in TR3, Puna is the boss who posses the Ora dagger, he uses the artefact to obtain the power of lightning and the mutation to create Lizard men. 
 
-When the Puna triggered in the level, he remains immobile until Lara gets close, then he rotates toward her and shot her with lightnings from his hand and head, eventually, he also invoke Lizard men to harass Lara, when 2 lizards are spawned, Puna summons a magic shield to stops Lara's bullets and stop attacking lara until the lizards as been killed and then return to attack lara one more. Once he gets defeated, a big magical explosion happens in the place making Puna disappear (dont do any damage).
+When the Puna triggered in the level, he remains immobile until Lara gets close, then he rotates toward her and shot her with lightnings from his right hand and head, eventually, he also invoke Lizard men to harass Lara, when 2 lizards are spawned, Puna summons a magic shield to stops Lara's bullets and stop attacking lara until the lizards as been killed and then return to attack lara one more. Once he gets defeated, a big magical explosion happens in the place making Puna disappear (dont do any damage).
 
 ## Links:
 * TEN Repo: https://github.com/TombEngine/Resources/blob/main/Wad2%20Objects/tr3_puna_TEN.wad2
