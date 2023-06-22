@@ -41,7 +41,7 @@ For Puna to spawn 2 lizard, lizard must be placed in the same room as puna.
 
 ## Conversion Requirements
 * Puna can be taken from TR3 games: Puna Temple. Lizard is also available in the level Madubu Gorge.
-* For Puna can work properly, he needs two custom objects (available in the wad provided in the links area).
+* For Puna to work properly, he needs two custom objects (available in the wad provided in the links area).
 - (290) BOSS_SHIELD
 - (291) BOSS_EXPLOSION_SHOCKWAVE
 * Once placed in the level, it's also need to manually activate the sound TR3_Blast_Circle in TombEditor->Level->Samples Infos.
